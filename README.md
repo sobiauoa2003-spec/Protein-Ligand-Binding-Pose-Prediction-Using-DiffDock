@@ -69,16 +69,6 @@ The top-ranked pose for ligand 1 is saved as a protein–ligand complex in [`com
 - Compare poses of the **same** ligand with each other. Scores across different ligands depend on ligand size and type, so do not read them as relative binding strength.
 - In this example, paracetamol has a positive top score (0.2553), while caffeine's best pose is negative (-0.2575), so its predicted poses are less reliable.
 
-Repository structure
-
-```
-.
-├── README.md
-├── protein.pdb                  # Input protein structure
-├── complex_Lig_1_Pose_1.pdb     # Top-ranked pose for ligand 1 (protein + ligand)
-└── diffdock_ranking.csv         # Confidence scores for all poses
-```
-
  Output file formats
 
 diffdock_ranking.csv`
