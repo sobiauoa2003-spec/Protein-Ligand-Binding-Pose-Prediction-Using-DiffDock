@@ -1,6 +1,6 @@
  Drug–Target Interaction Prediction (DiffDock)
 
-Predict how small-molecule ligands bind to a protein target. Give the tool a protein structure (PDB) and one or more ligands (SMILES), and it returns ranked docking poses with confidence scores, using [DiffDock](https://github.com/gcorso/DiffDock), a diffusion-based molecular docking model.
+Predict how small-molecule ligands bind to a protein target. Give the tool a protein structure (PDB) and one or more ligands (SMILES), and it returns ranked docking poses with confidence scores, using a diffusion-based molecular docking model.
 
  Features
 
@@ -78,6 +78,17 @@ diffdock_ranking.csv`
 | `ligand` | Index of the ligand in the input list (1-based) |
 | `rank` | Pose rank for that ligand (1 = most confident) |
 | `confidence_score` | DiffDock confidence score |
+
+ References
+
+This project uses DiffDock, an open-source,
+diffusion-based molecular docking model.
+
+Original GitHub Repository:
+https://github.com/gcorso/DiffDock
+
+
+
  Limitations
 
 - Predictions are computational and need experimental validation.
